@@ -1,32 +1,66 @@
-# ===== Gemini Web 核心域名 =====
-DOMAIN,gemini.google.com
-DOMAIN,bard.google.com
+# 1. Antigravity / Gemini / CloudCode 核心域
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity-unleash.goog
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,goog
 
-# ===== 认证与账户同步 =====
-DOMAIN,accounts.google.com
-DOMAIN,oauth2.googleapis.com
-DOMAIN,play.google.com
+# 2. 最容易漏走 DIRECT 的 .cn 与安全浏览域（放 CN 规则前！）
+DOMAIN,safebrowsing.googleapis.com
+DOMAIN-SUFFIX,services.googleapis.cn
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,gstatic.cn
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,google.com.hk
 
-# ===== 静态资源与多模态素材 (图片/视频/插件) =====
+# 3. Google 核心服务 / 账号 / Gmail / 地图 / API
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google
+DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,googlevideo.com
 
-# ===== API 与 后端通信 (流式响应关键) =====
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN-SUFFIX,googleapis.com
+# 4. 配套基础设施 / 验证 / 下载 / 统计 / Android / Chrome
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googletagservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,web.dev
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,gmail
 
-# ===== 实时通信与 WebSocket (Gemini Live) =====
-DOMAIN-KEYWORD,speech
-DOMAIN-SUFFIX,google.com
-
-# ===== Google One / AI Premium 验证 =====
-DOMAIN,one.google.com
-
-# ===== Fallback IP (针对 DNS/SNI 问题) =====
-IP-CIDR,142.250.0.0/15,Gemini,no-resolve
-IP-CIDR,172.217.0.0/16,Gemini,no-resolve
-IP-CIDR,216.58.0.0/15,Gemini,no-resolve
-IP-CIDR,74.125.0.0/16,Gemini,no-resolve
+# 5. IP 段兜底
+IP-CIDR,142.250.0.0/15,no-resolve
+IP-CIDR,172.217.0.0/16,no-resolve
+IP-CIDR,216.58.192.0/19,no-resolve
+IP-CIDR,34.64.0.0/10,no-resolve
+IP-CIDR,35.184.0.0/13,no-resolve
