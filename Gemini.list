@@ -1,11 +1,23 @@
-# 1. Antigravity / Gemini / CloudCode 核心域
+# 1. Antigravity / Gemini / CloudCode / AI 核心域
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN,antigravity-unleash.goog
 DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,google.dev
 DOMAIN-SUFFIX,goog
+DOMAIN,ai.google.dev
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,makersuite.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,apis.google.com
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
+DOMAIN-KEYWORD,generativelanguage
 
 # 2. 最容易漏走 DIRECT 的 .cn 与安全浏览域（放 CN 规则前！）
 DOMAIN,safebrowsing.googleapis.com
