@@ -1,15 +1,10 @@
-# ai_rules
-
-**QX / Shadowrocket**
+# rules
 
 WeBull
-👉🏻️: https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/WeBull.list
+https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/WeBull.list
 
 TradingView
-👉🏻️: https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/TradingView.list
+https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/TradingView.list
 
-Gemini
-👉🏻️: https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/Gemini.list
-
-Claude
-👉🏻️: https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/Claude.list
+AI
+https://raw.githubusercontent.com/smilingmiao/overseas_ai_rules/main/AI-All-in-One.list
