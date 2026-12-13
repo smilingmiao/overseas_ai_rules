@@ -1,55 +1,62 @@
 # ==================== X / Twitter 专用规则 ====================
-# 主域名
+
+#######「X（Twitter）核心域名与短链」
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,t.co
-
-# 媒体与静态资源（非常重要）
-DOMAIN-SUFFIX,twimg.com
-DOMAIN-SUFFIX,twimg.co
-DOMAIN-SUFFIX,twimg.org
-DOMAIN-SUFFIX,abs.twimg.com
-DOMAIN-SUFFIX,pbs.twimg.com
-DOMAIN-SUFFIX,video.twimg.com
-DOMAIN-SUFFIX,ton.twimg.com
-
-# 底层与历史域名
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twtrdns.net
-DOMAIN-SUFFIX,twitteroauth.com
-DOMAIN-SUFFIX,twitterinc.com
-DOMAIN-SUFFIX,twittercommunity.com
-DOMAIN-SUFFIX,twitterflightschool.com
-DOMAIN-SUFFIX,twitterstat.us
-DOMAIN-SUFFIX,twitter.biz
-DOMAIN-SUFFIX,twitter.jp
+DOMAIN-SUFFIX,twitpic.com
+DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,tweetdeck.com
+DOMAIN-SUFFIX,vine.co
+DOMAIN-SUFFIX,periscope.tv
+DOMAIN-SUFFIX,pscp.tv
+
+#######「X（Twitter）媒体分发、CDN 与附属服务」
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twimg.co
+DOMAIN-SUFFIX,twimg.org
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,tellapart.com
-DOMAIN-SUFFIX,twvid.com
-DOMAIN-SUFFIX,twitpic.com
+DOMAIN-SUFFIX,mopub.com
+DOMAIN-SUFFIX,gnip.com
+DOMAIN-SUFFIX,twitter.jp
+DOMAIN-SUFFIX,twitter.biz
+DOMAIN-SUFFIX,twittercommunity.com
+DOMAIN-SUFFIX,twitterflightschool.com
+DOMAIN-SUFFIX,twitterinc.com
+DOMAIN-SUFFIX,twitteroauth.com
+DOMAIN-SUFFIX,twitterstat.us
 
-# 直播相关（Periscope 遗留）
-DOMAIN-SUFFIX,pscp.tv
-DOMAIN-SUFFIX,periscope.tv
-DOMAIN-SUFFIX,vine.co
-
-# xAI / Grok（可选，建议加上）
+#######「xAI / Grok 关联域名」
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.ai
 
-# 关键词兜底（谨慎使用）
+#######「关键词兜底」
 DOMAIN-KEYWORD,twitter
 DOMAIN-KEYWORD,twimg
 
-# X 官方部分 IP 段（可选，提高覆盖率）
-IP-CIDR,69.195.160.0/19,no-resolve
-IP-CIDR,104.244.40.0/21,no-resolve
+#######「X（Twitter）官方 IPv4 地址段」
 IP-CIDR,192.133.76.0/22,no-resolve
+IP-CIDR,199.16.156.0/22,no-resolve
 IP-CIDR,199.59.148.0/22,no-resolve
 IP-CIDR,199.96.56.0/21,no-resolve
 IP-CIDR,202.160.128.0/22,no-resolve
 IP-CIDR,209.237.192.0/19,no-resolve
+IP-CIDR,69.195.160.0/19,no-resolve
+IP-CIDR,104.244.40.0/21,no-resolve
+IP-CIDR,185.45.4.0/22,no-resolve
+
+#######「X（Twitter）官方 IPv6 地址段」
+IP-CIDR6,2620:109:c000::/40,no-resolve
+IP-CIDR6,2a00:1a48::/32,no-resolve
+
+#######「X（Twitter）全量官方 ASN」
+IP-ASN,13414,no-resolve
+IP-ASN,35995,no-resolve
+IP-ASN,54888,no-resolve
+IP-ASN,63179,no-resolve
