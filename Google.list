@@ -147,12 +147,6 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubemusic.com
 
-#######「关键词兜底（覆盖所有冷门国别 google.xx 域名）」
-DOMAIN-KEYWORD,google
-DOMAIN-KEYWORD,gstatic
-DOMAIN-KEYWORD,googleapis
-DOMAIN-KEYWORD,youtube
-
 #######「Google 官方核心 IPv4 地址段（含 Public DNS 与全量基础设施）」
 IP-CIDR,8.8.4.0/24,no-resolve
 IP-CIDR,8.8.8.0/24,no-resolve
@@ -229,3 +223,9 @@ IP-ASN,36492,no-resolve
 IP-ASN,43515,no-resolve
 IP-ASN,139070,no-resolve
 IP-ASN,139190,no-resolve
+
+#######「关键词兜底（覆盖所有冷门国别 google.xx 域名）」
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,gstatic
+DOMAIN-KEYWORD,googleapis
+DOMAIN-KEYWORD,youtube
